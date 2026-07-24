@@ -34,16 +34,16 @@ Computer Science undergraduate at **FAST-NUCES**, with a strong foundation in pr
 
 ### 🚀 Projects
 
-- **[University Management System](https://github.com/abeerashraf1405/University-Management-System-cpp-code)** — A console-based UMS built with custom Linked Lists, Hash Tables, Graphs, and AVL Trees for optimized data retrieval and management.
-- **[Urban Delivery Robot](https://github.com/abeerashraf1405/Urban-Delivery-Robot)** — A visual simulator in Python comparing 5 AI pathfinding algorithms (BFS, DFS, UCS, Greedy, A*) on a procedurally generated city grid.
-- **[Banking & Financial System](https://github.com/abeerashraf1405/Banking-Financial-System)** — A banking system with a 20-table Oracle SQL/PL-SQL schema (procedures, triggers, views) integrated with a C# Windows Forms frontend.
-- **[Café Website — Pour & Pause](https://github.com/abeerashraf1405/Pour-and-Pause-Caf-)** — A fully responsive café website using HTML, CSS, and vanilla JavaScript, featuring a dynamic menu, shopping cart system, user authentication, and checkout process.
-- **[Atari Breakout (x86 Assembly)](https://github.com/abeerashraf1405/Atari-Breakout-x86-Assembly)** — A classic Atari Breakout clone developed in x86 Assembly (NASM) for DOS, featuring real-time collision detection, scoring logic, and multi-level speed controls.
+- **[University Management System](https://github.com/abeerashraf1405/University-Management-System-cpp-code)** : A console-based UMS built with custom Linked Lists, Hash Tables, Graphs, and AVL Trees for optimized data retrieval and management.
+- **[Urban Delivery Robot](https://github.com/abeerashraf1405/Urban-Delivery-Robot)** : A visual simulator in Python comparing 5 AI pathfinding algorithms (BFS, DFS, UCS, Greedy, A*) on a procedurally generated city grid.
+- **[Banking & Financial System](https://github.com/abeerashraf1405/Banking-Financial-System)** : A banking system with a 20-table Oracle SQL/PL-SQL schema (procedures, triggers, views) integrated with a C# Windows Forms frontend.
+- **[Café Website - Pour & Pause](https://github.com/abeerashraf1405/Pour-and-Pause-Caf-)** : A fully responsive café website using HTML, CSS, and vanilla JavaScript, featuring a dynamic menu, shopping cart system, user authentication, and checkout process.
+- **[Atari Breakout (x86 Assembly)](https://github.com/abeerashraf1405/Atari-Breakout-x86-Assembly)** : A classic Atari Breakout clone developed in x86 Assembly (NASM) for DOS, featuring real-time collision detection, scoring logic, and multi-level speed controls.
 
 ### 🏆 Achievements
 
-- **BrainByte Hackathon 2025 — 2nd Place**: Secured 2nd place among competing teams, demonstrating skills in algorithms, software development, teamwork, and creative problem-solving.
-- **Individual TED-Style Talk**: Delivered a 10-minute solo TED-style talk — scriptwriting, slide design, and live delivery to 50+ classmates, receiving positive faculty feedback.
+- **BrainByte Hackathon 2025, 2nd Place**: Secured 2nd place among competing teams, demonstrating skills in algorithms, software development, teamwork, and creative problem-solving.
+- **Individual TED-Style Talk**: Delivered a 10-minute solo TED-style talk, scriptwriting, slide design, and live delivery to 50+ classmates, receiving positive faculty feedback.
 
 ### 📜 Certifications
 
@@ -102,13 +102,6 @@ No build tools or dependencies required - it's a static HTML/CSS page.
 - **LinkedIn:** [linkedin.com/in/abeer-ashraf](https://www.linkedin.com/in/abeer-ashraf-459564321/)
 - **GitHub:** [github.com/abeerashraf1405](https://github.com/abeerashraf1405)
 
-## 🔮 Future Improvements
-
-- [ ] Add JavaScript for the mobile nav toggle and typing-text rotation
-- [ ] Add a dedicated projects/case-study page for deeper write-ups
-- [ ] Add a downloadable resume/CV button
-- [ ] Optimize image loading and add lazy-loading
-- [ ] Add light/dark theme toggle
 
 ## 📄 License
 
